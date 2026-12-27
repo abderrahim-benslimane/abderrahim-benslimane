@@ -1,6 +1,6 @@
 # Abderrahim Benslimane
 
-**Enterprise Architect — Network, Hybrid Cloud, Automation & AIOps | Certified Cisco Systems Instructor (CCSI)**
+**Enterprise Architect — Network, Hybrid Cloud, Automation & AIOps · Certified Cisco Systems Instructor (CCSI)**
 
 Montréal, QC, Canada · Canadian Permanent Resident · French / English
 
