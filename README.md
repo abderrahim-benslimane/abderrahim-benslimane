@@ -107,7 +107,7 @@ I am also a professional trainer: a **Certified Cisco Systems Instructor (CCSI)*
 - Administered the data center and VMware platform.
 
 ### Cisco Networking Academy — Morocco / Algeria
-**Cisco Instructor (part-time)** · *MIAGE, Casablanca: from Jan 2018 · Tlemcen: Jan 2014 – Aug 2018*
+**Cisco Instructor (part-time)** · *MIAGE, Casablanca: Jan 2018 – May 2021 · Tlemcen: Jan 2014 – Aug 2018*
 
 - Taught CCNA and CCNP Routing & Switching, CCNP Enterprise, CyberOps, CCNA Security and IT Essentials.
 
