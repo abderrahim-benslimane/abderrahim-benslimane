@@ -13,7 +13,7 @@ permalink: /formateur-cisco-hpe-aruba-devops-automation-aiops/en/
 
 **Abderrahim Benslimane · Certified Cisco Systems Instructor (CCSI) · Aruba Certified Instructor · HPE Certified Instructor**
 
-I have 23+ years of experience in IT (since 2003) and have trained people since the start of my career, alongside my roles in networking, systems and architecture. I have delivered official Cisco courses as a CCSI since 2019. **I teach in Arabic, French and English.** I have trained students, technicians, engineers and managers in several countries across Africa and Europe. I am also an enterprise architect specializing in networking, automation and AIOps, so what I teach comes from networks I design and develop.
+I have 23+ years of experience in IT and have trained people since the start of my career, alongside my roles in networking, systems and architecture. I have delivered official Cisco courses as a CCSI since 2019. **I teach in Arabic, French and English.** I have trained students, technicians, engineers and managers in several countries across Africa and Europe. I am also an enterprise architect specializing in networking, automation and AIOps, so what I teach comes from networks I design and develop.
 
 ## Courses delivered
 

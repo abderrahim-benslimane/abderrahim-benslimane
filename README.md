@@ -13,7 +13,7 @@ Montréal, QC, Canada · Canadian Permanent Resident · Arabic / French / Englis
 
 ## Summary
 
-Enterprise Architect with 23+ years in IT (since 2003), currently at **CGI**, where I lead the SD-WAN modernization of a multinational's network and build AI-powered network operations with MCP servers, AI agents and locally hosted LLMs.
+Enterprise Architect with 23+ years in IT, currently at **CGI**, where I lead the SD-WAN modernization of a multinational's network and build AI-powered network operations with MCP servers, AI agents and locally hosted LLMs.
 
 I am also a professional trainer: a **Certified Cisco Systems Instructor (CCSI)** and **HPE Aruba Certified Instructor**. I have trained people since the start of my career, alongside my engineering and architecture roles, and I teach in Arabic, French and English. I deliver official Cisco and HPE Aruba courses, build hands-on labs and prepare engineers for certification. What I teach comes from networks I design and run.
 
