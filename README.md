@@ -15,7 +15,7 @@ Montréal, QC, Canada · Canadian Permanent Resident · Arabic / French / Englis
 
 Enterprise Architect with 23+ years in IT, currently at **CGI**, where I lead the SD-WAN modernization of a multinational's network and build AI-powered network operations with MCP servers, AI agents and locally hosted LLMs.
 
-I am also a professional trainer: a **Certified Cisco Systems Instructor (CCSI)** and **HPE Aruba Certified Instructor**, with 13+ years of teaching recognized by Cisco. I deliver official Cisco and HPE Aruba courses, build hands-on labs and prepare engineers for certification. What I teach comes from networks I design and run.
+I am also a professional trainer: a **Certified Cisco Systems Instructor (CCSI)** and **HPE Aruba Certified Instructor**. I have trained people since the start of my career, alongside my engineering and architecture roles, and I teach in Arabic, French and English. I deliver official Cisco and HPE Aruba courses, build hands-on labs and prepare engineers for certification. What I teach comes from networks I design and run.
 
 **Active certifications:** CCSI · Aruba Certified Instructor · HPE Certified Instructor · CCNP Enterprise · CCNP Automation · CCNA Cybersecurity · HPE Aruba Campus Access
 
@@ -32,7 +32,7 @@ I am also a professional trainer: a **Certified Cisco Systems Instructor (CCSI)*
 | **Huawei** | Routing & Switching, as HCSI instructor |
 | **Cisco Networking Academy** | CCNA and CCNP Routing & Switching, IT Essentials (CompTIA A+) |
 
-- **Delivery:** instructor-led, on site and online, for engineers, corporate teams and students in several countries.
+- **Delivery:** instructor-led, on site and online, in Arabic, French and English, for engineers, corporate teams and students in several countries.
 - **Lab and course design:** creator of **PodLab** (PodLabHub), an online platform that gives each trainee a complete network, with guided labs, step-by-step checks and live console monitoring for the trainer.
 - **Course author:** 4-day Proxmox VE course with 10 guided labs (three-node cluster, Ceph, high availability, live migration, VMware disk import, backup and restore).
 - **Recognition:** Cisco *Instructor 10 Years of Service* (2023) and *5 Years of Service* (2018).

@@ -1,6 +1,6 @@
 ---
 title: "Formateur Cisco, HPE Aruba, DevOps, Automation et AIOps"
-description: "Abderrahim Benslimane, formateur international certifié Cisco CCSI et HPE Aruba : CCNA, CCNP, automation, DevOps et expertise AIOps. Plus de 20 ans d'enseignement."
+description: "Abderrahim Benslimane, formateur international certifié Cisco CCSI et HPE Aruba : CCNA, CCNP, automation, DevOps, AIOps. Cours en arabe, français et anglais."
 lang: fr
 permalink: /formateur-cisco-hpe-aruba-devops-automation-aiops/
 ---
@@ -13,7 +13,7 @@ permalink: /formateur-cisco-hpe-aruba-devops-automation-aiops/
 
 **Abderrahim Benslimane · Certified Cisco Systems Instructor (CCSI) · Aruba Certified Instructor · HPE Certified Instructor**
 
-J'enseigne l'informatique et les réseaux depuis plus de 20 ans, dont les cours officiels Cisco comme instructeur CCSI depuis 2019. J'ai formé des étudiants, des techniciens, des ingénieurs et des cadres dans plusieurs pays, en Afrique et en Europe. Je suis aussi architecte d'entreprise, spécialisé en réseau, automation et AIOps. Ce que j'enseigne vient donc de réseaux que je conçois et que je fais évoluer.
+J'ai plus de 23 ans d'expérience en informatique et je forme depuis le début de ma carrière, en parallèle de mes postes en réseau, systèmes et architecture. J'anime les cours officiels Cisco comme instructeur CCSI depuis 2019. **Je donne mes cours en arabe, en français et en anglais.** J'ai formé des étudiants, des techniciens, des ingénieurs et des cadres dans plusieurs pays, en Afrique et en Europe. Je suis aussi architecte d'entreprise, spécialisé en réseau, automation et AIOps. Ce que j'enseigne vient donc de réseaux que je conçois et que je fais évoluer.
 
 ## Formations données
 
