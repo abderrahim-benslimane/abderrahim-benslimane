@@ -1,24 +1,5 @@
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  var blocks = document.querySelectorAll('.lang-block');
-  if (blocks.length < 2) return;
-  function show(code) {
-    blocks.forEach(function (b) { b.hidden = b.id !== code; });
-    document.documentElement.lang = code;
-  }
-  function pick() {
-    var h = location.hash.slice(1);
-    if (h === 'en' || h === 'fr') return h;
-    return /^fr/i.test(navigator.language || '') ? 'fr' : 'en';
-  }
-  show(pick());
-  document.querySelectorAll('a[href="#en"], a[href="#fr"]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      var code = a.getAttribute('href').slice(1);
-      history.replaceState(null, '', '#' + code);
-      show(code);
-    });
-  });
-});
-</script>
+{% if page.url contains '/formateur-cisco-hpe-aruba-devops-automation-aiops/' %}
+<link rel="alternate" hreflang="fr" href="https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/">
+<link rel="alternate" hreflang="en" href="https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/">
+<link rel="alternate" hreflang="x-default" href="https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/">
+{% endif %}
