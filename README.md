@@ -7,6 +7,7 @@ Montréal, QC, Canada · Canadian Permanent Resident · French / English
 - **Email:** [abenslimane2022@gmail.com](mailto:abenslimane2022@gmail.com)
 - **LinkedIn:** [linkedin.com/in/abderrahim-benslimane](https://www.linkedin.com/in/abderrahim-benslimane)
 - **Credly (verified badges):** [credly.com/users/benslimaneabderrahim](https://www.credly.com/users/benslimaneabderrahim)
+- **Page formateur (français):** [Formateur Cisco CCSI et HPE Aruba à Montréal](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-ccsi-aruba-montreal/)
 
 ---
 
