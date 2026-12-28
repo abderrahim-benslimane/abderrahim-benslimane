@@ -2,12 +2,12 @@
 
 **Enterprise Architect — Network, Hybrid Cloud, Automation & AIOps · Certified Cisco Systems Instructor (CCSI)**
 
-Montréal, QC, Canada · Canadian Permanent Resident · French / English
+Montréal, QC, Canada · Canadian Permanent Resident · Arabic / French / English
 
 - **Email:** [abenslimane2022@gmail.com](mailto:abenslimane2022@gmail.com)
 - **LinkedIn:** [linkedin.com/in/abderrahim-benslimane](https://www.linkedin.com/in/abderrahim-benslimane)
 - **Credly (verified badges):** [credly.com/users/benslimaneabderrahim](https://www.credly.com/users/benslimaneabderrahim)
-- **Instructor page (English / français):** [Cisco, HPE Aruba, DevOps, Automation and AIOps Instructor](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/)
+- **Instructor page:** [English](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/) · [Français](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/)
 
 ---
 
@@ -160,4 +160,4 @@ Cisco, HPE and PMI entries can be checked on [Credly](https://www.credly.com/use
 
 ## Languages
 
-French: native / bilingual · English: professional working proficiency
+Arabic: native · French: native / bilingual · English: professional working proficiency
