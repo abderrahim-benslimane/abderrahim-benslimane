@@ -5,7 +5,7 @@
 Montréal, QC, Canada · Canadian Permanent Resident · Arabic / French / English
 
 - **Email:** [abenslimane2022@gmail.com](mailto:abenslimane2022@gmail.com)
-- **LinkedIn:** [linkedin.com/in/abderrahim-benslimane](https://www.linkedin.com/in/abderrahim-benslimane)
+- **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abderrahim%20Benslimane-0A66C2?logo=linkedin&logoColor=white)](https://ca.linkedin.com/in/abderrahim-benslimane)
 - **Credly (verified badges):** [credly.com/users/benslimaneabderrahim](https://www.credly.com/users/benslimaneabderrahim)
 - **Instructor page:** [English](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/) · [Français](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/)
 
