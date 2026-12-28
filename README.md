@@ -119,6 +119,14 @@ I am also a professional trainer: a **Certified Cisco Systems Instructor (CCSI)*
 - Launched the center's Cisco, Red Hat Linux and Microsoft training partnerships.
 - Administered the Cisco online training platform.
 
+### National Specialized Institute of Vocational Training — Algeria
+**IT Teacher** · *Jan 2004 – Dec 2013*
+
+- Trained network technicians and administrators, and taught Cisco courses at the institute's Cisco academy.
+- Taught networking, programming (C++, JavaScript, PHP/MySQL) and office software.
+- Supervised internships and final-year projects.
+- Trained company staff in computing and office tools.
+
 ---
 
 ## Certifications
@@ -160,4 +168,4 @@ Cisco, HPE and PMI entries can be checked on [Credly](https://www.credly.com/use
 
 ## Languages
 
-Arabic: native · French: native / bilingual · English: professional working proficiency
+Arabic: native · French: native / bilingual · English: full professional proficiency
