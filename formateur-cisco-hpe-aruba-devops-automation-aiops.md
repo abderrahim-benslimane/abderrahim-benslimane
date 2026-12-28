@@ -5,7 +5,7 @@ lang: fr
 permalink: /formateur-cisco-hpe-aruba-devops-automation-aiops/
 ---
 
-[English](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/) · [Français](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/)
+[English](https://abderrahim-benslimane.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/) · [Français](https://abderrahim-benslimane.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/)
 
 <div lang="fr" markdown="1">
 
@@ -82,6 +82,6 @@ Mes badges se vérifient sur [Credly](https://www.credly.com/users/benslimaneabd
 
 - **Courriel** : [abenslimane2022@gmail.com](mailto:abenslimane2022@gmail.com)
 - **LinkedIn** : [linkedin.com/in/abderrahim-benslimane](https://www.linkedin.com/in/abderrahim-benslimane)
-- **CV complet, en anglais** : [voir la page](https://bpbenabd2010.github.io/abderrahim-benslimane/)
+- **CV complet, en anglais** : [voir la page](https://abderrahim-benslimane.github.io/abderrahim-benslimane/)
 
 </div>

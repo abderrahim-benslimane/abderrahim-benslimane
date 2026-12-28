@@ -5,7 +5,7 @@ lang: en
 permalink: /formateur-cisco-hpe-aruba-devops-automation-aiops/en/
 ---
 
-[English](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/) · [Français](https://bpbenabd2010.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/)
+[English](https://abderrahim-benslimane.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/en/) · [Français](https://abderrahim-benslimane.github.io/abderrahim-benslimane/formateur-cisco-hpe-aruba-devops-automation-aiops/)
 
 <div lang="en" markdown="1">
 
@@ -82,6 +82,6 @@ Write to me with the course, the dates and the number of participants.
 
 - **Email:** [abenslimane2022@gmail.com](mailto:abenslimane2022@gmail.com)
 - **LinkedIn:** [linkedin.com/in/abderrahim-benslimane](https://www.linkedin.com/in/abderrahim-benslimane)
-- **Full CV:** [view the page](https://bpbenabd2010.github.io/abderrahim-benslimane/)
+- **Full CV:** [view the page](https://abderrahim-benslimane.github.io/abderrahim-benslimane/)
 
 </div>
